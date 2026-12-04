@@ -14,15 +14,10 @@
 
 | Detail Sebelum Edit | Form Edit Siswa | Hasil Setelah Edit |
 | :---: | :---: | :---: |
-| <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/7ab6261c-fffe-4505-ba0d-dec2bc7ff119" />
- | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/7b9c955b-fabf-4d7d-9f6f-53daf53c77a8" />
- | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/22af4169-8edd-4c44-9585-d6709be49a0f" />
- |
+| <img width="220" alt="Detail Sebelum Edit" src="https://github.com/user-attachments/assets/7ab6261c-fffe-4505-ba0d-dec2bc7ff119" /> | <img width="220" alt="Form Edit Siswa" src="https://github.com/user-attachments/assets/7b9c955b-fabf-4d7d-9f6f-53daf53c77a8" /> | <img width="220" alt="Hasil Setelah Edit" src="https://github.com/user-attachments/assets/22af4169-8edd-4c44-9585-d6709be49a0f" /> |
 
 ### 2. Operasi DELETE
 
 | Detail Data | Konfirmasi Hapus | Hasil Setelah Hapus |
 | :---: | :---: | :---: |
-| <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b2d99665-0ae5-46ca-85c7-ef53636659c8" />
- | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/4252ecd2-7b52-4576-80bd-da051c912649" />
- | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/d93a42be-2d78-436a-ba69-a4347f886aa9" /> |
+| <img width="220" alt="Detail Data" src="https://github.com/user-attachments/assets/b2d99665-0ae5-46ca-85c7-ef53636659c8" /> | <img width="220" alt="Konfirmasi Hapus" src="https://github.com/user-attachments/assets/4252ecd2-7b52-4576-80bd-da051c912649" /> | <img width="220" alt="Hasil Setelah Hapus" src="https://github.com/user-attachments/assets/d93a42be-2d78-436a-ba69-a4347f886aa9" /> |
