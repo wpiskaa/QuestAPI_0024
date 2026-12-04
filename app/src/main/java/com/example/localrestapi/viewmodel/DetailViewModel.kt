@@ -12,6 +12,7 @@ import com.example.localrestapi.repositori.RepositoryDataSiswa
 import com.example.localrestapi.uicontroller.route.DestinasiDetail
 import kotlinx.coroutines.launch
 import retrofit2.HttpException
+import retrofit2.Response
 import java.io.IOException
 
 sealed interface StatusUIDetail {
@@ -47,6 +48,19 @@ class DetailViewModel(
                 Log.e("DetailViewModel", "Error saat getSatuSiswa", e)
                 StatusUIDetail.Error
             }
+        }
+    }
+
+    suspend fun hapusSatuSiswa() {
+        try {
+            val resp: Response<Void> = repositoryDataSiswa.hapusSatuSiswa(idSiswa)
+            if (resp.isSuccessful) {
+                Log.d("DetailViewModel", "Sukses hapus data: ${resp.message()}")
+            } else {
+                Log.e("DetailViewModel", "Gagal hapus data: ${resp.errorBody()?.string()}")
+            }
+        } catch (e: Exception) {
+            Log.e("DetailViewModel", "Exception saat hapus data", e)
         }
     }
 }
