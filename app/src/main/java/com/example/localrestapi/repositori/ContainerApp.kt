@@ -15,7 +15,7 @@ interface ContainerApp {
 
 class DefaultContainerApp : ContainerApp {
     // IP lokal laptop agar koneksi emulator ke Laragon lancar
-    private val baseurl = "http://10.69.6.167/umyTI/"
+    private val baseurl = "http://192.168.100.46/umyTI/"
 
     private val logging = HttpLoggingInterceptor().apply {
         level = HttpLoggingInterceptor.Level.BODY
@@ -25,16 +25,16 @@ class DefaultContainerApp : ContainerApp {
         .addInterceptor(logging)
         .build()
 
+    private val json = Json {
+        ignoreUnknownKeys = true
+        prettyPrint = true
+        isLenient = true
+    }
+
     private val retrofit: Retrofit = Retrofit.Builder()
         .baseUrl(baseurl)
         .client(client)
-        .addConverterFactory(
-            Json {
-                ignoreUnknownKeys = true
-                prettyPrint = true
-                isLenient = true
-            }.asConverterFactory("application/json".toMediaType())
-        )
+        .addConverterFactory(json.asConverterFactory("application/json".toMediaType()))
         .build()
 
     private val retrofitService: ServiceApiSiswa by lazy {
