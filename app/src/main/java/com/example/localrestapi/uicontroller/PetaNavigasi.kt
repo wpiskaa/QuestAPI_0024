@@ -13,6 +13,7 @@ import com.example.localrestapi.uicontroller.route.DestinasiEdit
 import com.example.localrestapi.uicontroller.route.DestinasiEntry
 import com.example.localrestapi.uicontroller.route.DestinasiHome
 import com.example.localrestapi.view.DetailSiswaScreen
+import com.example.localrestapi.view.EditSiswaScreen
 import com.example.localrestapi.view.EntrySiswaScreen
 import com.example.localrestapi.view.HomeScreen
 
@@ -70,6 +71,23 @@ fun HostNavigasi(
                     navController.navigate(DestinasiHome.route) {
                         popUpTo(DestinasiHome.route) { inclusive = true }
                     }
+                }
+            )
+        }
+        composable(
+            route = DestinasiEdit.routeWithArgs,
+            arguments = listOf(navArgument(DestinasiEdit.itemIdArg) {
+                type = NavType.IntType
+            })
+        ) {
+            EditSiswaScreen(
+                navigateBack = {
+                    navController.navigate(DestinasiHome.route) {
+                        popUpTo(DestinasiHome.route) { inclusive = true }
+                    }
+                },
+                onNavigateUp = {
+                    navController.navigateUp()
                 }
             )
         }
