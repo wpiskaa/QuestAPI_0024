@@ -14,10 +14,15 @@
 
 | Detail Sebelum Edit | Form Edit Siswa | Hasil Setelah Edit |
 | :---: | :---: | :---: |
-| <!-- Tempel <img width="220" src="..." /> di sini --> | <!-- Tempel <img width="220" src="..." /> di sini --> | <!-- Tempel <img width="220" src="..." /> di sini --> |
+| <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/7ab6261c-fffe-4505-ba0d-dec2bc7ff119" />
+ | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/7b9c955b-fabf-4d7d-9f6f-53daf53c77a8" />
+ | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/22af4169-8edd-4c44-9585-d6709be49a0f" />
+ |
 
 ### 2. Operasi DELETE
 
 | Detail Data | Konfirmasi Hapus | Hasil Setelah Hapus |
 | :---: | :---: | :---: |
-| <!-- Tempel <img width="220" src="..." /> di sini --> | <!-- Tempel <img width="220" src="..." /> di sini --> | <!-- Tempel <img width="220" src="..." /> di sini --> |
+| <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/b2d99665-0ae5-46ca-85c7-ef53636659c8" />
+ | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/4252ecd2-7b52-4576-80bd-da051c912649" />
+ | <img width="1080" height="2400" alt="image" src="https://github.com/user-attachments/assets/d93a42be-2d78-436a-ba69-a4347f886aa9" /> |
