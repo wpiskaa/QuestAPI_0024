@@ -10,6 +10,7 @@ import androidx.lifecycle.viewModelScope
 import com.example.localrestapi.repositori.RepositoryDataSiswa
 import com.example.localrestapi.uicontroller.route.DestinasiEdit
 import kotlinx.coroutines.launch
+import retrofit2.Response
 
 class EditViewModel(
     savedStateHandle: SavedStateHandle,
@@ -27,6 +28,37 @@ class EditViewModel(
                     .toUiStateSiswa(true)
             } catch (e: Exception) {
                 Log.e("EditViewModel", "Gagal memuat data siswa untuk edit", e)
+            }
+        }
+    }
+
+    fun updateUiState(detailSiswa: DetailSiswa) {
+        uiStateSiswa = UIStateSiswa(
+            detailSiswa = detailSiswa,
+            isEntryValid = validasiInput(detailSiswa)
+        )
+    }
+
+    private fun validasiInput(uiState: DetailSiswa = uiStateSiswa.detailSiswa): Boolean {
+        return with(uiState) {
+            nama.isNotBlank() && alamat.isNotBlank() && telpon.isNotBlank()
+        }
+    }
+
+    suspend fun editSatuSiswa() {
+        if (validasiInput(uiStateSiswa.detailSiswa)) {
+            try {
+                val call: Response<Void> = repositoryDataSiswa.editSatuSiswa(
+                    idSiswa,
+                    uiStateSiswa.detailSiswa.toDataSiswa()
+                )
+                if (call.isSuccessful) {
+                    Log.d("EditViewModel", "Update sukses: ${call.message()}")
+                } else {
+                    Log.e("EditViewModel", "Update error: ${call.errorBody()?.string()}")
+                }
+            } catch (e: Exception) {
+                Log.e("EditViewModel", "Exception saat update data", e)
             }
         }
     }
